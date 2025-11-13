@@ -1,0 +1,12 @@
+{
+  "name": "toobovan",
+  "version": "1.0.0",
+  "description": "Un petit jeu écologique faisant usage de l'API OpenAQ.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Hikki",
+  "license": "ISC"
+}

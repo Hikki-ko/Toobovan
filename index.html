@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toobovan</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="main_title">Toobovan</h1>
+    </header>
+    <main class="game_container">
+      <!-- Côté de gauche -->
+      <section class="quizz_container">
+        <!-- Affichage des lieux -->
+        <div class="window locations_container">
+          <!-- Affichage de score -->
+          <div class="score_display">
+            <!-- Nombre de réponses correctes -->
+            <div class="score_item item">
+              <span id="current_score">0</span><span>réponses correctes</span>
+            </div>
+            <!-- Nombre de réponses restantes -->
+            <div class="score_item item">
+              <span id="remaining_questions">0</span
+              ><span>questions restantes</span>
+            </div>
+          </div>
+          <h2 class="subtitle">Quelle est la ville la plus polluée ?</h2>
+          <!-- Formulaire -->
+          <div class="container_locations">
+            <!-- Lieu n°1 -->
+            <div class="location_details item">
+              <div class="location_name" id="location1_name"></div>
+              <div class="country_name" id="country1_name"></div>
+              <div class="country_flag" id="country1_flag"></div>
+              <input type="radio" name="location" value="location1" />
+            </div>
+            <!-- Lieu n°2 -->
+            <div class="location_details item">
+              <div class="location_name" id="location2_name"></div>
+              <div class="country_name" id="country2_name"></div>
+              <div class="country_flag" id="country2_flag"></div>
+              <input type="radio" name="location" value="location2" />
+            </div>
+          </div>
+          <button class="button">Confirmer ma réponse</button>
+        </div>
+        <!-- Résumé de réponse -->
+        <div class="window">
+          <h2 class="subtitle" id="summary_title"></h2>
+        </div>
+      </section>
+      <!-- Côté de droite -->
+      <aside class="window score">
+        <h2 class="subtitle">Derniers scores</h2>
+      </aside>
+    </main>
+  </body>
+  <!-- Insertion de script -->
+  <script src="./assets/javascript/script.js"></script>
+</html>
