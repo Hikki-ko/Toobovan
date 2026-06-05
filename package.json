@@ -2,7 +2,8 @@
   "name": "toobovan",
   "version": "1.0.0",
   "description": "Un petit jeu écologique faisant usage de l'API OpenAQ.",
-  "main": "index.js",
+  "main": "./assets/javascript/script.js",
+  "type":"module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },

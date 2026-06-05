@@ -1,63 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Toobovan</title>
-    <link rel="stylesheet" href="./assets/css/style.css" />
-  </head>
-  <body>
-    <header>
-      <h1 class="main_title">Toobovan</h1>
-    </header>
-    <main class="game_container">
-      <!-- Côté de gauche -->
-      <section class="quizz_container">
-        <!-- Affichage des lieux -->
-        <div class="window locations_container">
-          <!-- Affichage de score -->
-          <div class="score_display">
-            <!-- Nombre de réponses correctes -->
-            <div class="score_item item">
-              <span id="current_score">0</span><span>réponses correctes</span>
-            </div>
-            <!-- Nombre de réponses restantes -->
-            <div class="score_item item">
-              <span id="remaining_questions">0</span
-              ><span>questions restantes</span>
-            </div>
-          </div>
-          <h2 class="subtitle">Quelle est la ville la plus polluée ?</h2>
-          <!-- Formulaire -->
-          <div class="container_locations">
-            <!-- Lieu n°1 -->
-            <div class="location_details item">
-              <div class="location_name" id="location1_name"></div>
-              <div class="country_name" id="country1_name"></div>
-              <div class="country_flag" id="country1_flag"></div>
-              <input type="radio" name="location" value="location1" />
-            </div>
-            <!-- Lieu n°2 -->
-            <div class="location_details item">
-              <div class="location_name" id="location2_name"></div>
-              <div class="country_name" id="country2_name"></div>
-              <div class="country_flag" id="country2_flag"></div>
-              <input type="radio" name="location" value="location2" />
-            </div>
-          </div>
-          <button class="button">Confirmer ma réponse</button>
-        </div>
-        <!-- Résumé de réponse -->
-        <div class="window">
-          <h2 class="subtitle" id="summary_title"></h2>
-        </div>
-      </section>
-      <!-- Côté de droite -->
-      <aside class="window score">
-        <h2 class="subtitle">Derniers scores</h2>
-      </aside>
-    </main>
-  </body>
-  <!-- Insertion de script -->
-  <script src="./assets/javascript/script.js"></script>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Toobovan</title>
+		<link
+			rel="shortcut icon"
+			href="./assets/images/favicon.ico"
+			type="image/x-icon"
+		/>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+			crossorigin="anonymous"
+		/>
+	</head>
+	<body class="bg-body-tertiary">
+		<!-- header -->
+		<nav class="navbar bg-white shadow-sm">
+			<div class="container">
+				<a class="navbar-brand fw-bold" href="">
+					<img
+						src="./assets/images/favicon.ico"
+						alt="Logo"
+						width="40"
+						class="me-2"
+					/>
+					Toobovan
+				</a>
+			</div>
+		</nav>
+		<!-- eof. header -->
+		<!-- main -->
+		<main class="container py-5">
+			<div class="row justify-content-center">
+				<div class="col-lg-8">
+					<div class="card border-0 shadow-lg">
+						<div class="card-body p-5">
+							<h1 class="text-center mb-4">Testez-vos connaissances !</h1>
+							<p class="lead text-center">
+								Chaque jour, nous sommes exposés à la pollution atmosphérique,
+								un enjeu majeur pour notre santé et notre environnement.
+							</p>
+
+							<p class="text-center text-secondary">
+								Relevez le défi en répondant à des questions sur la qualité de
+								l'air et découvrez votre niveau de connaissance.
+							</p>
+
+							<p class="text-center text-primary">
+								Choisissez le nombre de questions souhaité, lancez le quiz et
+								suivez votre progression en temps réel.
+							</p>
+							<!-- eof. main -->
+							<!-- slider -->
+							<div class="mt-5">
+								<div class="mt-5">
+									<div class="d-flex justify-content-between mb-2">
+										<span>1</span>
+										<span id="sliderValue">50</span>
+										<span>100</span>
+									</div>
+
+									<input
+										type="range"
+										class="form-range"
+										min="1"
+										max="100"
+										value="50"
+										id="questionRange"
+									/>
+								</div>
+
+								<!-- Bouton -->
+								<div class="text-center mt-4">
+									<p>
+										Allons y pour
+										<span id="numberOfQuestions"></span> questions !
+									</p>
+									<button class="btn btn-primary btn-lg px-5">Commencer</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+	</body>
+	<!-- Insertion de script -->
+	<script src="./assets/javascript/script.js"></script>
 </html>
