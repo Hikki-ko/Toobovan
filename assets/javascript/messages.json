@@ -1,0 +1,48 @@
+{
+	"ONE": [
+		"L'air est pur, respirez à pleins poumons !",
+		"Le souffle de l'air est impeccable, emplissez vos poumons sans retenue !",
+		"Inhalons cette bouffée de pureté, c'est le moment d'un grand bol d'air frais !",
+		"L'atmosphère est limpide, ouvrez grand votre cage thoracique et savourez !",
+		"Profitez de cet air vivifiant, il est temps de prendre une bonne inspiration profonde !",
+		"Ici, l'air est cristallin : offrez-vous une respiration généreuse et revigorante !"
+	],
+	"TWO": [
+		"L'air est de bonne qualité. La majorité des gens peut en profiter sans aucune restriction.",
+		"Nous jouissons d'une qualité d'air agréable, ce qui est une excellente nouvelle pour l'immense majorité de la population.",
+		"L'indice de l'air est au vert. Une situation idéale pour la quasi-totalité d'entre nous.",
+		"Respirer est un bonheur aujourd'hui grâce à l'air sain. Une aubaine pour le plus grand nombre.",
+		"L'atmosphère est parfaitement saine. Un vrai soulagement et un bienfait pour la grande majorité des citoyens."
+	],
+	"THREE": [
+		"L'indice de l'air est jugé satisfaisant, cependant il est conseillé aux populations vulnérables de réduire toute activité physique soutenue en plein air.",
+		"Bien que l'air soit respirable, les sujets fragiles doivent modérer leur activité physique intense à l'extérieur.",
+		"On relève une qualité d'air moyenne; par mesure de précaution, les individus sensibles devraient éviter les exercices ardus à l'extérieur.",
+		"L'air est d'une qualité correcte, mais pour les personnes à risque, il est préférable d'éviter les activités de forte intensité en extérieur.",
+		"Le niveau de pollution atmosphérique reste tolérable, néanmoins, il est recommandé aux personnes sensibles d'alléger leurs efforts physiques extérieurs."
+	],
+	"FOUR": [
+		"Ici, tout le monde peut commencer à ressentir des effets. Les groupes sensibles devraient absolument éviter les activités extérieures.",
+		"Le niveau de pollution est tel que l'ensemble de la population risque de ressentir des désagréments. Il est impératif que les personnes fragiles s'abstiennent de toute activité en plein air.",
+		"Des symptômes peuvent apparaître chez chacun. Les populations les plus sensibles doivent, sans exception, renoncer à toute sortie et exercice à l'extérieur.",
+		"L'air affecte désormais tout le monde. Les individus à risque sont formellement invités à rester à l'intérieur et à éviter tout effort physique extérieur.",
+		"Attention, des effets se font sentir sur la santé de tous. Il est vivement recommandé aux groupes vulnérables d'interrompre immédiatement leurs activités en milieu extérieur.",
+		"La qualité de l'air est mauvaise et potentiellement irritante pour la population entière. Les personnes les plus fragiles doivent impérativement et strictement rester confinées pour éviter les efforts intenses dehors."
+	],
+	"FIVE": [
+		"Une alerte sanitaire a certainement déjà été déclenchée. Évitez toute activité physique en extérieur. Restez à l'intérieur et fermez les fenêtres si possible.",
+		"Le pic de pollution a probablement mené au déclenchement d'une alerte sanitaire. Cessez tout exercice physique dehors, maintenez-vous à l'intérieur et veillez à calfeutrer les ouvertures.",
+		"L'état d'urgence sanitaire est vraisemblablement en vigueur. Abstenez-vous de tout effort en extérieur. Il est crucial de rester à l'abri et de garder vos fenêtres closes.",
+		"Une procédure d'alerte sanitaire est active. Toute activité extérieure doit être proscrite. Il est fortement recommandé de se confiner à l'intérieur et de condamner les fenêtres.",
+		"Compte tenu des taux, l'alerte maximale est sans doute lancée. La consigne est d'éviter toute activité physique dehors. Protégez-vous en restant à l'intérieur, les fenêtres devant être fermées si possible.",
+		"L'air est extrêmement dangereux, l'alerte santé est confirmée. On demande à chacun de stopper les efforts physiques en extérieur. Cherchez refuge à l'intérieur et scellez vos fenêtres."
+	],
+	"SIX": [
+		"Urgence sanitaire ! L'air est très nocif. Il est impératif de prendre des mesures pour se protéger et de réduire au maximum le temps passé dehors.",
+		"Alerte rouge sanitaire ! L'air ambiant présente un danger élevé pour la santé. Chacun doit mettre en place des mesures de protection immédiates et limiter drastiquement ses déplacements à l'extérieur.",
+		"Danger immédiat pour la santé ! L'atmosphère est extrêmement toxique. Nous exigeons que des précautions soient prises et que le temps passé hors des bâtiments soit réduit au strict minimum.",
+		"Situation critique : l'air est hautement pollué. Il est essentiel d'adopter des gestes barrières de protection et de minimiser le plus possible la durée des activités extérieures.",
+		"Urgence absolue ! La nocivité de l'air est avérée. Il est désormais obligatoire d'appliquer des mesures de protection et de diminuer considérablement le temps d'exposition à l'extérieur.",
+		"Point de vigilance maximal ! La qualité de l'air met gravement la santé en péril. Des dispositions de protection s'imposent : le temps passé à l'extérieur doit être réduit au maximum vital."
+	]
+}

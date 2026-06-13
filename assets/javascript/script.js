@@ -13,4 +13,18 @@ window.addEventListener('DOMContentLoaded', (event) => {
 	startGame.addEventListener('click', (event) => {
 		window.location.replace('/pages/game.html');
 	});
+
+	// Récupérer les messages
+	function fetchJSONData() {
+		fetch('./messages.json')
+			.then((response) => {
+				if (!response.ok) {
+					throw new Error(`HTTP error! Status: ${response.status}`);
+				}
+				return response.json();
+			})
+			.then((data) => console.log(data))
+			.catch((error) => console.error('Failed to fetch data:', error));
+	}
+	fetchJSONData();
 });
